@@ -38,7 +38,7 @@ _MukEvaluation_ features a small set of statistic components.
 _MukVisualization_ provides classes that visualize trajectories, search graphs, surfaces meshes and other stuff via VTK.
 _MukAppModels_ wraps the above to provide short and easy handling of the concepts of running image processing pipelines, perform trajectory planning, visualize and evaluate results.
 
-# Applications
+# Executables
 Activate the application Utilities_IPCAI2019 in cmake to include the executable for running experiments based on our publication.
 Unfortunately, we cannot make the medical data publically available at the moment, so you have to find other data to perform own experiments. 
 We suggest you try the publically available data set published with this paper:
