@@ -2,6 +2,9 @@
 This codebase was published along with our IPCAI 2019 submission "Towards an automatic preoperative pipeline for image-guided temporal bone surgery".
 It includes necessary libraries for image processing and trajectory planning at the temporal bone.
 
+# License
+Published under the GNU LGPL license version 3.
+
 # Dependencies
 boost (https://www.boost.org/)
 Eigen (http://eigen.tuxfamily.org/index.php?title=Main_Page)
