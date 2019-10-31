@@ -11,41 +11,41 @@ It includes necessary c++ libraries for image processing, trajectory planning an
 Published under the GNU LGPL license version 3.
 
 # Dependencies
-boost (https://www.boost.org/)
-Eigen (http://eigen.tuxfamily.org/index.php?title=Main_Page)
-loki (http://loki-lib.sourceforge.net/)
-GrisFramework (https://github.com/MECLabTUDA/GrisFramework)
-ACVD (https://github.com/valette/ACVD)
-The Computational Geometry Algorithms Library (CGAL) (https://www.cgal.org/)
-Open Motion Planning Library (OMPL) (http://ompl.kavrakilab.org/)
-Qt (https://www.qt.io/)
-The Visualization Toolkit (VTK) (https://vtk.org/)
-Insight Segmentaiton and Registration Toolkit (ITK) (https://itk.org/)
-Gurobi (when using the convex optimization option)
+- boost (https://www.boost.org/)
+- Eigen (http://eigen.tuxfamily.org/index.php?title=Main_Page)
+- loki (http://loki-lib.sourceforge.net/)
+- GrisFramework (https://github.com/MECLabTUDA/GrisFramework)
+- ACVD (https://github.com/valette/ACVD)
+- The Computational Geometry Algorithms Library (CGAL) (https://www.cgal.org/)
+- Open Motion Planning Library (OMPL) (http://ompl.kavrakilab.org/)
+- Qt (https://www.qt.io/)
+- The Visualization Toolkit (VTK) (https://vtk.org/)
+- Insight Segmentaiton and Registration Toolkit (ITK) (https://itk.org/)
+- Gurobi (when using the convex optimization option)
 
 # Known good configurations
 Tested only with Microsoft Visual Studio 2015, x64, release.
-boost 1.59
-Eigen 3.2.7
-loki -
-GrisFramework 0.6
-ACVD -
-CGAL 4.7
-OMPL 1.2.1
-Qt 5.7
-VTK 7.1.1
-ITK 4.11
-Gurobi 8.0.0
+- boost 1.59
+- Eigen 3.2.7
+- loki -
+- GrisFramework 0.6
+- ACVD -
+- CGAL 4.7
+- OMPL 1.2.1
+- Qt 5.7
+- VTK 7.1.1
+- ITK 4.11
+- Gurobi 8.0.0
 
 # Libraries 
-_MukCommon_ includes interfaces, basic geometric tools and classes shared by the other libraries
-_MukAlgorithm_ and _MukImaging_ are used to create an image pipeline as a direct acyclic graph and wraps, among others, ITK and VTK algorithms.
-_MukPathPlanning_ defines motion planning algorithms, e.g. a Spline-Based RRT-connect.
-_MukEvaluation_ features a small set of statistic components.
-_MukNavigation_ includes a dummy navigator to simulate insertion of instruments along the paths and and an interface to write own plugins, e.g. based on the PlusToolkit.
-_MukVisualization_ provides classes that visualize trajectories, search graphs, surfaces meshes and other stuff via VTK.
-_MukQt_ provides widget for the GUI using Qt.
-_MukAppModels_ wraps the above to provide short and easy handling of the concepts of running image processing pipelines, perform trajectory planning, visualize and evaluate results.
+- _MukCommon_ includes interfaces, basic geometric tools and classes shared by the other libraries
+- _MukAlgorithm_ and _MukImaging_ are used to create an image pipeline as a direct acyclic graph and wraps, among others, ITK and VTK algorithms.
+- _MukPathPlanning_ defines motion planning algorithms, e.g. a Spline-Based RRT-connect.
+- _MukEvaluation_ features a small set of statistic components.
+- _MukNavigation_ includes a dummy navigator to simulate insertion of instruments along the paths and and an interface to write own plugins, e.g. based on the PlusToolkit.
+- _MukVisualization_ provides classes that visualize trajectories, search graphs, surfaces meshes and other stuff via VTK.
+- _MukQt_ provides widget for the GUI using Qt.
+- _MukAppModels_ wraps the above to provide short and easy handling of the concepts of running image processing pipelines, perform trajectory planning, visualize and evaluate results.
 
 # Executables
 using CMake activate the application 
